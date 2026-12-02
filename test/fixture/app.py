@@ -2,4 +2,4 @@
 from openai import OpenAI
 
 client = OpenAI()
-reply = client.chat.completions.create(model="gpt-3.5-turbo", messages=[{"role": "user", "content": "Hello"}])
+reply = client.chat.completions.create(model="gpt-5.6-terra", messages=[{"role": "user", "content": "Hello"}])
