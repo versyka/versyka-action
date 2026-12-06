@@ -4,3 +4,4 @@
 ignore:
   - test/fixture/**
   - .github/**
+  - index.mjs # the scanner itself: example model IDs in its comments
