@@ -10,7 +10,7 @@
 
 ![The Versyka check on openai/openai-quickstart-python: 2 retired models in 4 places and 1 SDK two majors behind](docs/demo.png)
 
-*A real run on OpenAI's own quickstart repo, which still calls `gpt-3.5-turbo` after OpenAI stopped serving it on 2026-10-23.*
+*A real run on OpenAI's own quickstart repo, which still calls `gpt-5.6-terra` after OpenAI stopped serving it on 2026-10-23.*
 
 **Try it without installing anything:** paste any public repository into the [free repository check](https://www.versyka.com/model-retirements#check).
 
