@@ -1,0 +1,6 @@
+# Versyka's own settings for this repository (the same file customers use).
+# The test fixtures and CI comments name retired models on purpose: they're how the Action is tested,
+# not code that calls them, so scans and the README badge leave them out.
+ignore:
+  - test/fixture/**
+  - .github/**
